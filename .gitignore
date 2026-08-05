@@ -1,0 +1,107 @@
+# =======================================================================
+# 1. PYTHON & VIRTUAL ENVIRONMENTS
+# =======================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+pythonenv/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =======================================================================
+# 2. ENVIRONMENT VARIABLES & SECRETS (CRITICAL)
+# =======================================================================
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+.flaskenv
+secrets.json
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+
+# =======================================================================
+# 3. IDEs & EDITORS
+# =======================================================================
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Text editors
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =======================================================================
+# 4. DATASETS, DATABASES, & LARGE FILES
+# =======================================================================
+# Databases
+*.sqlite3
+*.db
+
+# Large Data formats
+*.csv
+*.xlsx
+*.xls
+*.jsonl
+*.parquet
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Logs
+*.log
+logs/
+
+# =======================================================================
+# 5. PACKAGING & BUILD TOOLS (UV / PIPENV / POETRY)
+# =======================================================================
+.uv/
+.pdm.toml
+.pdm-plugins/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
