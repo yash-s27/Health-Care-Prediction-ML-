@@ -1,8 +1,71 @@
 import streamlit as st
 from prediction_helper import predict
 
-# Define the page layout
-st.title('Health Insurance Cost Predictor')
+st.set_page_config(
+    page_title="Health Insurance Cost Predictor",
+    page_icon="🏥",
+    layout="wide"
+)
+
+st.title("🏥 Health Insurance Cost Predictor")
+
+st.markdown("""
+Predict personalized health insurance premiums using a machine learning regression model.
+
+---
+""")
+
+
+with st.sidebar:
+    st.header("📌 Project Details")
+
+    st.markdown("""
+**Task**
+- Insurance Premium Prediction
+- Supervised Regression
+
+**Final Model**
+- Linear Regression
+
+**Models Evaluated**
+- Linear Regression
+- Ridge Regression
+- XGBoost
+
+**Evaluation**
+- R² Score
+- MSE
+- RMSE
+
+**Data Pipeline**
+- Missing Value Handling
+- Feature Encoding
+- Feature Selection (VIF)
+- Data Segmentation
+
+**Tech Stack**
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+
+**Deployment**
+- Render
+
+**Source Control**
+- GitHub
+
+---
+
+👨‍💻 **Developed by**
+
+Yash Sharma
+""")
+
+
+
+
 
 categorical_options = {
     'Gender': ['Male', 'Female'],
@@ -19,6 +82,7 @@ categorical_options = {
     'Insurance Plan': ['Bronze', 'Silver', 'Gold']
 }
 
+st.subheader("📝 Enter Applicant Details")
 # Create four rows of three columns each
 row1 = st.columns(3)
 row2 = st.columns(3)
@@ -71,6 +135,15 @@ input_dict = {
 }
 
 # Button to make prediction
-if st.button('Predict'):
+if st.button("🔍 Predict Insurance Cost", use_container_width=True):
     prediction = predict(input_dict)
-    st.success(f'Predicted Health Insurance Cost: {prediction}')
+    st.success(f"💰 Estimated Insurance Cost: ₹ {prediction:,.2f}")
+
+st.markdown("---")
+
+st.caption(
+    "This project is intended for educational and portfolio purposes. "
+    "Predictions are generated using a trained Linear Regression model."
+    '''Model Selection Rationale:
+    Linear Regression was selected due to its high performance on the test set while providing excellent interpretability and low inference latency.'''
+)
